@@ -1,0 +1,16 @@
+{
+  "name": "pausa-tv",
+  "appName": "YouTube com pausa",
+  "version": "1.0.0",
+  "description": "Pausa de 5 minutos a cada 45 e canais bloqueados no YouTube da TV",
+  "packageType": "mods",
+  "websiteURL": "https://www.youtube.com/tv",
+  "main": "pausa.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaFastForward",
+    "MediaRewind"
+  ]
+}
